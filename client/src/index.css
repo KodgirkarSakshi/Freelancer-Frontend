@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom colors */
+.bg-bg {
+  @apply bg-white;
+}
+
+.text-primary {
+  @apply text-blue-700;
+}
+
+.bg-primary {
+  @apply bg-blue-600;
+}
+
+.hover\:bg-accent:hover {
+  @apply bg-cyan-500;
+}
+
+body {
+  @apply bg-white text-gray-800;
+}
+
+/* Form Styles */
+.form-wrapper {
+  @apply flex justify-center items-center min-h-screen bg-white;
+}
+
+.form-container {
+  @apply w-full max-w-sm p-6 bg-white border rounded-lg shadow-lg;
+}
+
+.form-heading {
+  @apply text-2xl font-bold mb-4 text-center;
+}
+
+.input-field {
+  @apply w-full p-2 border border-gray-300 rounded-md mb-4;
+}
+
+.submit-button {
+  @apply w-full bg-primary text-white py-2 rounded-md hover:bg-accent transition;
+}
+
+.form-link {
+  @apply text-center text-sm mt-4;
+}
